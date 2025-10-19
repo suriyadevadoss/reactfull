@@ -1,0 +1,16 @@
+h1{
+ color: rgb(204, 65, 169);
+ padding-left: 50%;
+}
+img{
+    padding-left: 50%;
+}
+.suriya{
+    display: flex;
+    justify-content: space-around;
+}
+button{
+    margin-left: 50%;
+  
+    
+}
